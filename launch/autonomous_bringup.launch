@@ -1,0 +1,16 @@
+<launch>
+  <!-- Start the Pi camera -->
+  <include file="$(find raspicam_node)/launch/camerav2_1280x960.launch">
+    <!-- tweak args as needed; e.g., exposure, framerate, etc. -->
+  </include>
+
+  <!-- Image processing: subscribes to the camera topic, publishes /cmd_vel -->
+  <node pkg="rsdis_tf" type="image_processing.py" name="image_processing" output="screen">
+    <!-- Uncomment if you need a remap to what your code expects:
+    <remap from="/raspicam_node/image" to="/camera/image_raw"/>
+    -->
+  </node>
+
+  <!-- Motor control: subscribes to /cmd_vel, drives GPIO/PWM -->
+  <node pkg="rsdis_tf" type="motor_control.py" name="motor_control" output="screen" />
+</launch>

@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<package format="2">
+  <name>rsdis_tf</name>
+  <version>0.0.1</version>
+  <description>Final project nodes: teleop, motor_control, image_processing</description>
+
+  <maintainer email="1250394@isep.ipp.pt">José Barbosa</maintainer>
+  <license>MIT</license>
+
+  <buildtool_depend>catkin</buildtool_depend>
+
+  <depend>rospy</depend>
+  <depend>roscpp</depend>
+  <depend>std_msgs</depend>
+  <depend>geometry_msgs</depend>
+  <depend>sensor_msgs</depend>
+  <depend>cv_bridge</depend>
+  <depend>image_transport</depend>
+
+  <!-- If you intend to use the external teleop_twist_keyboard instead of your teleop.py, add: -->
+  <!-- <exec_depend>teleop_twist_keyboard</exec_depend> -->
+</package>

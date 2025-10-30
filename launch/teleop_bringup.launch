@@ -1,0 +1,11 @@
+<launch>
+  <!-- Your motor driver subscribes to /cmd_vel -->
+  <node pkg="rsdis_tf" type="motor_control.cpp" name="motor_control" output="screen" />
+
+  <!-- Option A: your teleop node publishes /cmd_vel -->
+  <node pkg="teleop_twist_keyboard" type="teleop_twist_keyboard.py" name="teleop" output="screen" />
+
+  <!-- Option B (instead of your teleop.py):
+  <node pkg="teleop_twist_keyboard" type="teleop_twist_keyboard.py" name="teleop" output="screen" />
+  -->
+</launch>
